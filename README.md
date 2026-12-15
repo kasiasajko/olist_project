@@ -13,17 +13,8 @@ The project uses the [Olist Brazilian E-Commerce dataset](https://www.kaggle.com
 Raw CSV files are stored in a Databricks Volume and processed through Bronze, Silver and Gold layers.
 
 ## Architecture
-```mermaid
-flowchart LR
-    A[Olist CSV Files] --> B[Databricks Volume]
-    B --> C[Bronze Delta Tables]
-    C --> D[Silver Delta Tables]
-    D --> E[Gold Delta Tables]
 
-    J[Databricks Lakeflow Job] -. orchestrates .-> C
-    J -.-> D
-    J -.-> E
-```
+![Olist Data Pipeline Architecture](docs/architecture.png)
 
 The pipeline follows the Medallion Architecture and is orchestrated using a Databricks Lakeflow Job.
 
