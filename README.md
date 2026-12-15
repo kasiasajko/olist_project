@@ -107,5 +107,8 @@ Task dependencies ensure that each layer runs only after the previous layer has 
 - Missing product categories are represented as `unknown` in the Gold reporting layer.
   
 ## Future Improvements
-
-## What I learned
+- Implement incremental data ingestion using Auto Loader instead of full batch reloads.
+- Introduce Delta Lake MERGE operations to support incremental updates and upserts.
+- Refactor the pipeline using Lakeflow Spark Declarative Pipelines.
+- Automate data quality validation using expectations and additional data quality tests.
+- Implement CI/CD workflows using GitHub Actions and Databricks Declarative Automation Bundles.
